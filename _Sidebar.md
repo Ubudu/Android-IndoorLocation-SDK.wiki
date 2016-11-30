@@ -11,6 +11,9 @@
 * [Compass][compass]
 * [Tiles][tiles]
 
+#### Advanced
+* [Georeferencing][georeferencing]
+
 [home]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki
 [installing]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Installing
 [howtouse]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/How-to-use
@@ -20,3 +23,4 @@
 [rangedbeaconsnotifier]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Ranged-beacons-notifier
 [compass]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Compass
 [tiles]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Tiles
+[georeferencing]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Georeferencing
