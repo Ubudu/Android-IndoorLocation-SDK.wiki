@@ -1,5 +1,3 @@
-### Ranged beacons notifier
-
 It is possible to receive updates related to the beacons that are being ranged by the device. The returned beacons list will contain only the beacons that have been positioned on the map during its creation in the [Manager Platform](http://manager.ubudu.com).
 The `UbuduBeacon` object contains complete information about the beacon like:
 
