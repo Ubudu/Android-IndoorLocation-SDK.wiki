@@ -1,5 +1,4 @@
 * [Home][home]
-* [Preparing Indoor Location application][preparingindoorlocationapplication]
 
 #### Basics
 * [Installing][installing]
