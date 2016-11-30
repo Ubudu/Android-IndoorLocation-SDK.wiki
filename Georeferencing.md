@@ -2,7 +2,7 @@ Since Ubudu SDK version 1.9.2 Indoor Location is enhanced with a georeferencing 
 
 In practice georeferencing process creates a new image of different dimensions in which every pixel of the input image gets new pixel-coordinates on the output image that are referenced to the real-world geographic coordinates.
 
-Georeferencing wizard that allows to create a georeferenced map is available in the Ubudu manager platform. It all starts with defining the reference points both on the input image and on the target geographical map view:
+Georeferencing wizard that allows to create a georeferenced map is available in the [Ubudu Manager Platform](https://manager.ubudu.com). It all starts with defining the reference points both on the input image and on the target geographical map view:
 
 ![Fig. 1 Defining the reference points](https://github.com/Ubudu/Android-IndoorLocation-SDK/blob/master/docs_images/step1.png)
 
