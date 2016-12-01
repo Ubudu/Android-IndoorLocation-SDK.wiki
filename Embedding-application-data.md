@@ -2,7 +2,7 @@ There is an option to embed Indoor Location application data so no internet conn
 
 	mSdk.exportApplicationDataToExternalStorage();
 
-After calling this method all the data files already fetched from the Ubudu Manager Platform are exported to the external storage of the device (sd card). The data is saved into `ubudu_indoor_location` directory. 
+After calling this method all the data files fetched from the Ubudu Manager Platform are exported to the external storage of the device (sd card). The data is saved into `ubudu_indoor_location` directory. 
 
 **NOTE**: To use this feature in your build you need to add the following permission in the  manifest:
 
