@@ -14,7 +14,7 @@
 
 ```
     dependencies {
-        compile('com.ubudu.indoorlocation:ubudu-indoor-location-sdk:2.6.4@aar') {
+        compile('com.ubudu.indoorlocation:ubudu-indoor-location-sdk:2.7.0@aar') {
             transitive = true
         }
         // …
