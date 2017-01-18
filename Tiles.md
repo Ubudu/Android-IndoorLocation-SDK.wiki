@@ -8,6 +8,10 @@ The url's template is as follows:
 
 This is the tiles URL in a standard format that is supported e.g. by Google Maps API. For more details please see [this](https://developers.google.com/android/reference/com/google/android/gms/maps/model/TileOverlay).
 
+The map tiles base url is printed out above every floor map on the [Manager Platform's](http://manager.ubudu.com) map editor (see screenshot below):
+
+![](https://github.com/Ubudu/Android-IndoorLocation-SDK/blob/master/docs_images/tiles_url.png)
+
 #### Original map overlay image file
 
 The image that has been used to create a map in the [Manager Platform](http://manager.ubudu.com) can be retrieved in the mobile app e.g. for display purposes. It is possible to get an `java.io.InputStream` object with the map image:
