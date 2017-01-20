@@ -9,11 +9,9 @@ The SDK uses built in motion and magnetic field sensors to calculate the compass
 	
 Note: The magnetic sensor available in Android devices is not always accurate and demands simple calibration that can be done when the app is running:
 
-1. Tilt your phone forward and back,
-2. Move it side to side,
-3. And then tilt left and right,
-4. You may need to repeat the steps until your compass is calibrated.
+1. Wave your phone in the air making a figure of 8 couple of times.
+2. You may need to repeat the above until direction shown on your map display gets reasonable.
 
-	![](https://github.com/Ubudu/Android-IndoorLocation-SDK/blob/master/docs_images/compass_calibration.gif)
+	![](https://lh3.googleusercontent.com/eloZBMBLQ9o8CC_84rfN-JedVCdzStQhhbs1FImcgOEmUYoeijg-tS4xNh6Kmd234n4=w350)
 	
-	Image and instructions come from [support.google.com](https://support.google.com/gmm/answer/6145351?hl=en).
+	Image comes from [support.google.com](https://support.google.com/maps/answer/6145351?hl=en).
