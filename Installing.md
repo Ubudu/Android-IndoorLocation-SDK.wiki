@@ -64,3 +64,9 @@
 	    android:enabled="true"
 	    android:exported="true" >
 	</service>
+    
+    <service
+        android:name="com.ubudu.log.LogsService"
+        android:enabled="true"
+        android:exported="true" >
+    </service>
