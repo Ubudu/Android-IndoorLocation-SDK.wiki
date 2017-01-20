@@ -3,16 +3,19 @@
 #### Basics
 * [Installing][installing]
 * [How to use][howtouse]
+* [Georeferencing][georeferencing]
 
 #### Features
 * [Automatic service restart][automaticservicerestart]
-* [Embedding application data][embeddingapplicationdata]
 * [Ranged beacons notifier][rangedbeaconsnotifier]
-* [Compass][compass]
 * [Tiles][tiles]
 
 #### Advanced
-* [Georeferencing][georeferencing]
+* [Embedding application data][embeddingapplicationdata]
+* [Compass][compass]
+
+#### Tips & Tricks
+* [Fast integration with Google Maps][googlemapslayout]
 
 [home]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki
 [installing]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Installing
@@ -24,3 +27,4 @@
 [compass]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Compass
 [tiles]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Tiles
 [georeferencing]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Georeferencing
+[googlemapslayout]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/GoogleMapsLayout
