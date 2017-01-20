@@ -15,7 +15,7 @@
 * [Compass][compass]
 
 #### Tips & Tricks
-* [Fast integration with Google Maps][googlemapslayout]
+* [Fast integration with Google Maps][fastintegrationwithgooglemaps]
 
 [home]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki
 [installing]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Installing
@@ -27,4 +27,4 @@
 [compass]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Compass
 [tiles]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Tiles
 [georeferencing]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Georeferencing
-[googlemapslayout]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/GoogleMapsLayout
+[fastintegrationwithgooglemaps]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Fast-Integration-With-Google-Maps
