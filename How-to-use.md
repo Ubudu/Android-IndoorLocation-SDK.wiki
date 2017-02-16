@@ -73,3 +73,5 @@ If SDK should be stopped at some point please call the `stop()` method:
 	mIndoorLocationManager.stop();
 	
 This stops the bluetooth monitoring related to Ubudu Indoor Location.
+
+After SDK is started the `com.ubudu.indoorlocation.UbuduIndoorLocationDelegate` implementation methods are called automatically.
