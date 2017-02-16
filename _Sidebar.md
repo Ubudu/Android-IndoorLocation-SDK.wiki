@@ -13,6 +13,7 @@
 #### Advanced
 * [Embedding application data][embeddingapplicationdata]
 * [Compass][compass]
+* [PositionHistoryLogging][positionhistorylogging]
 
 #### Tips & Tricks
 * [Fast integration with Google Maps][fastintegrationwithgooglemaps]
@@ -28,3 +29,4 @@
 [tiles]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Tiles
 [georeferencing]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Georeferencing
 [fastintegrationwithgooglemaps]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Fast-Integration-With-Google-Maps
+[positionhistorylogging]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Posting-position-history-logs-for-analytics
