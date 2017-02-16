@@ -13,7 +13,7 @@
 #### Advanced
 * [Embedding application data][embeddingapplicationdata]
 * [Compass][compass]
-* [PositionHistoryLogging][positionhistorylogging]
+* [Posting position history logs for analytics][positionhistorylogging]
 
 #### Tips & Tricks
 * [Fast integration with Google Maps][fastintegrationwithgooglemaps]
