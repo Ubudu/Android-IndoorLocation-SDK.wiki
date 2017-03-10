@@ -6,6 +6,7 @@
 * [Georeferencing][georeferencing]
 
 #### Features
+* [Floors switching][floorsswitching]
 * [Automatic service restart][automaticservicerestart]
 * [Ranged beacons notifier][rangedbeaconsnotifier]
 * [Tiles][tiles]
@@ -30,3 +31,4 @@
 [georeferencing]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Georeferencing
 [fastintegrationwithgooglemaps]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Fast-Integration-With-Google-Maps
 [positionhistorylogging]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Posting-position-history-logs-for-analytics
+[floorsswitching]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Floors-switching
