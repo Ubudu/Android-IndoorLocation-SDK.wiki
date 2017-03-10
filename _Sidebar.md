@@ -8,13 +8,11 @@
 #### Features
 * [Floors switching][floorsswitching]
 * [Automatic service restart][automaticservicerestart]
-* [Ranged beacons notifier][rangedbeaconsnotifier]
 * [Tiles][tiles]
-
-#### Advanced
 * [Embedding application data][embeddingapplicationdata]
 * [Compass][compass]
 * [Posting position history logs for analytics][positionhistorylogging]
+* [Ranged beacons notifier][rangedbeaconsnotifier]
 
 #### Tips & Tricks
 * [Fast integration with Google Maps][fastintegrationwithgooglemaps]
