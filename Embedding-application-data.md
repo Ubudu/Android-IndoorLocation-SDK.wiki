@@ -19,12 +19,12 @@ When the files have been fetched and placed in the app's assets directory, the m
 	mSdk.setNamespace("1843291458ae318c504ab93bbd2cdd68a2002cde", "ubudu_indoor_location", new UbuduResultListener() {
             @Override
             public void success() {
-                printf("Application data loaded and ready.");
+                // Application data loaded and ready
             }
 
             @Override
-            public void error() {
-                printf("Application data could not be loaded.");
+            public void error(String message) {
+                // error with message
             }
 	});
 	
