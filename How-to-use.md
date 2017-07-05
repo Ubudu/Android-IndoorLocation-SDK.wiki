@@ -11,12 +11,12 @@ Next step is to set the application namespace (the visible uid String is just an
 	mSdk.setNamespace("1843291458ae318c504ab93bbd2cdd68a2002cde", new UbuduResultListener() {
         @Override
         public void success() {
-            printf("Application data fetched and ready.");
+            // Application data fetched and ready
         }
 
         @Override
-        public void error() {
-            printf("Application data could not be fetched due to a network error.");
+        public void error(String message) {
+            // error with message
         }
 	);
 
@@ -46,17 +46,17 @@ From this point the SDK can start its work. To start the positioning manager's `
 	mIndoorLocationManager.start(new UbuduStartCallback() {
 	
                 @Override
-                public void success() {
+                public void onSuccess() {
                     // SDK started
                 }
 
                 @Override
-                public void failure() {
+                public void onFailure() {
                     // SDK start failure
                 }
 
                 @Override
-                public void restartedAfterContentAutoUpdated() {
+                public void onRestartedAfterContentAutoUpdated() {
                     // SDK restarted after remote data auto-update
                 }
                 
