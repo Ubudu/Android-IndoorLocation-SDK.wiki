@@ -12,7 +12,7 @@ To register for ranged beacons updates use the following code:
 
     mIndoorLocationManager.setRangedBeaconsNotifier(new UbuduRangedBeaconsNotifier() {
         @Override
-        public void didRangeBeacons(List<UbuduBeacon> rangedBeacons) {
+        public void didRangeBeacons(List<ILBeacon> rangedBeacons) {
             // implement your logic here...
         }
     });
