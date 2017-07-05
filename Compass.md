@@ -1,11 +1,11 @@
 The SDK uses built in motion and magnetic field sensors to calculate the compass bearing. To receive bearing updates in the mobile application an `UbuduCompassListener` has to be used:
 
 	mIndoorLocationManager.setCompassListener(new UbuduCompassListener() {
-		@Override
-		public void azimuthUpdated(float azimuth) {
-			// ...
-		}
-	});
+            @Override
+            public void onAzimuthUpdated(float azimuth) {
+                // azimuth in a range from 0 to 359 degrees
+            }
+        });
 	
 Note: The magnetic sensor available in Android devices is not always accurate and demands simple calibration that can be done when the app is running:
 
