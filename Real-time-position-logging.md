@@ -49,4 +49,13 @@ mIndoorLocationManager.setLogger(new RealTimeLogger(getApplicationContext()
 This `Logger` pushes each received `PositionLog` object to the specified API url given in the constructor.
 If log cannot be send at the given moment in time it is persisted in the internal memory and will be sent later (an attempt to send persisted logs happens every 10 minutes).
 
-Please note that this is just sample implementation available within the Indoor Location SDK. The `Logger` interface allows the developer to implement any logic one might want.
+Please note that this is just sample implementation available within the Indoor Location SDK. The `Logger` interface allows the developer to implement any logic one might want, like:
+
+```
+mIndoorLocationManager.setLogger(new Logger() {
+    @Override
+    public void log(PositionLog positionLog) {
+        // custom logic ...
+    }
+});
+```
