@@ -66,14 +66,14 @@ Sample `toString()` output:
 
 ### Real-time logger
 
-The SDK exposes a sample extension of the `Logger` base class named `RealTimeLogger` that can be used as follows:
+The IL SDK exposes an extension of the `Logger` base class named `RealTimeLogger` that can be used as follows:
 
 ```
 mIndoorLocationManager.setLogger(
     new RealTimeLogger("http://mydomain.com/logger_web_socket_server"));
 ```
 
-`RealTimeLogger` attempts to send each received `PositionLog` json to the web socket which URL has to be specified in the logger's constructor. The implementation of the network communication is based on a standard web socket.
+`RealTimeLogger` attempts to send each received `PositionLog` json String object to the web socket which URL has to be specified in the logger's constructor. The implementation of the network communication is based on a standard web socket.
 
 #### Sample node.js web socket server
 
