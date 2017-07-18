@@ -1,9 +1,8 @@
 **NOTE: At this moment this feature is available only in the v2.11.3-SNAPSHOT.**
 
-This feature allows to define a position analytics `Logger` implementation to the Indoor Location SDK. This provides a way to process the user position logs in any desired way.
+This feature allows to define a position analytics `Logger` implementation to the Indoor Location SDK. This provides a way to process the user position logs in any desired way. The `Logger` base class allows the developer to define any logic one might want.
 
-### Logger base class
- 
+#### Logger base class
 ```
 public class Logger {
 
@@ -18,6 +17,27 @@ public class Logger {
 
 }
 ```
+#### Example
+```
+mIndoorLocationManager.setLogger(new Logger() {
+    @Override
+    public void log(PositionLog positionLog) {
+        // my custom logic ...
+    }
+
+    @Override
+    public void start() {
+        // do something to start logger
+    }
+
+    // let's assume it is not needed to do anything to stop
+    // this logger implementation so i do not 
+    // override `stop()` method at all
+});
+```
+
+The `Logger` base class is what Indoor Location SDK accepts in its `setLogger(Logger logger)` method.
+For now the base class defines 3 methods that are used inside the IL SDK to "control" the logger. It was decided to use a base class pattern and not interface just so the developer does not have to override all the methods if he does not want to.
 
 ### Data model
 `PositionLog` object is a data object containing all information about location of the user and the user itself. For convenience, the `toString()` method of `PositionLog` object returns a JSON String.
@@ -82,26 +102,4 @@ wsServer.on('request', function(request) {
 });
 ```
 
-![](https://github.com/Ubudu/Android-IndoorLocation-SDK/raw/master/docs_images/realtimelogger.png)
-
-### Custom logger
-
-Please note that `RealTimeLogger` is just sample extension available within the Indoor Location SDK API. The `Logger` base class allows the developer to define any logic one might want, like:
-
-```
-mIndoorLocationManager.setLogger(new Logger() {
-    @Override
-    public void log(PositionLog positionLog) {
-        // custom logic ...
-    }
-
-    @Override
-    public void start() {
-        // do something to start logger
-    }
-
-    // let's assume it is not needed to do anything to stop
-    // this logger implementation so i do not 
-    // override `stop()` method at all
-});
-```
+![](https://github.com/Ubudu/Android-IndoorLocation-SDK/raw/master/docs_images/realtimelogger.png) 
