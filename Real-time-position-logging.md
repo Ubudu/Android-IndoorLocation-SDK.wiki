@@ -42,11 +42,38 @@ Sample `toString()` output:
 The SDK exposes a sample implementation of the `Logger` interface named `RealTimeLogger` that can be used as follows:
 
 ```
-mIndoorLocationManager.setLogger(new RealTimeLogger("http://mydomain.com/logger_webservice"));
+mIndoorLocationManager.setLogger(
+    new RealTimeLogger("http://mydomain.com/logger_webservice"));
 ```
 
-This `Logger` sends each received `PositionLog` object to the specified web socket server URL given in the constructor.
-The implementation of the network communication is based on a standard web socket.
+`RealTimeLogger` attempts to send each received `PositionLog` json to the web socket which URL has to be specified in the logger's constructor. The implementation of the network communication is based on a standard web socket.
+
+#### Sample node.js web socket server
+
+This sample node.js web socket server can be used to quickly valid the `RealTimeLogger` proper operation. It uses `websocket` version `1.0.24` (https://www.npmjs.com/package/websocket).
+
+```
+var WebSocketServer = require('websocket').server;
+
+var wsServer = new WebSocketServer({
+    httpServer: server,
+    autoAcceptConnections: false
+});
+
+wsServer.on('request', function(request) {   
+    var connection = request.accept('', request.origin);
+    console.log((new Date()) + ' Connection accepted.');
+    connection.on('message', function(message) {
+        if (message.type === 'utf8') {
+            console.log('Position log: ' + message.utf8Data);
+            connection.sendUTF(message.utf8Data);
+        }
+    });
+    connection.on('close', function(reasonCode, description) {
+        console.log((new Date()) + ' RealTimeLogger ' + connection.remoteAddress + ' disconnected.');
+    });
+});
+```
 
 ### Custom logger
 
