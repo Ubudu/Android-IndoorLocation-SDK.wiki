@@ -43,7 +43,7 @@ The SDK exposes a sample implementation of the `Logger` interface named `RealTim
 
 ```
 mIndoorLocationManager.setLogger(
-    new RealTimeLogger("http://mydomain.com/logger_webservice"));
+    new RealTimeLogger("http://mydomain.com/logger_web_socket_server"));
 ```
 
 `RealTimeLogger` attempts to send each received `PositionLog` json to the web socket which URL has to be specified in the logger's constructor. The implementation of the network communication is based on a standard web socket.
