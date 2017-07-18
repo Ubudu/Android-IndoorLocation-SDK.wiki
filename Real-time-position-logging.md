@@ -2,12 +2,19 @@
 
 This feature allows to define a position analytics `Logger` implementation to the Indoor Location SDK. This provides a way to process the user position logs in any desired way.
 
-### Logger interface
+### Logger base class
  
 ```
-public interface Logger {
+public class Logger {
 
-    void log(PositionLog positionLog);
+    public void log(PositionLog positionLog) {
+    }
+
+    public void start() {
+    }
+
+    public void stop() {
+    }
 
 }
 ```
@@ -39,7 +46,7 @@ Sample `toString()` output:
 
 ### Real-time logger
 
-The SDK exposes a sample implementation of the `Logger` interface named `RealTimeLogger` that can be used as follows:
+The SDK exposes a sample extension of the `Logger` base class named `RealTimeLogger` that can be used as follows:
 
 ```
 mIndoorLocationManager.setLogger(
@@ -79,7 +86,7 @@ wsServer.on('request', function(request) {
 
 ### Custom logger
 
-Please note that `RealTimeLogger` is just sample implementation available within the Indoor Location SDK API. The `Logger` interface allows the developer to implement any logic one might want, like:
+Please note that `RealTimeLogger` is just sample extension available within the Indoor Location SDK API. The `Logger` base class allows the developer to define any logic one might want, like:
 
 ```
 mIndoorLocationManager.setLogger(new Logger() {
@@ -87,5 +94,14 @@ mIndoorLocationManager.setLogger(new Logger() {
     public void log(PositionLog positionLog) {
         // custom logic ...
     }
+
+    @Override
+    public void start() {
+        // do something to start logger
+    }
+
+    // let's assume it is not needed to do anything to stop
+    // this logger implementation so i do not 
+    // override `stop()` method at all
 });
 ```
