@@ -75,6 +75,8 @@ wsServer.on('request', function(request) {
 });
 ```
 
+![](https://github.com/Ubudu/Android-IndoorLocation-SDK/raw/master/docs_images/realtimelogger.png)
+
 ### Custom logger
 
 Please note that `RealTimeLogger` is just sample implementation available within the Indoor Location SDK API. The `Logger` interface allows the developer to implement any logic one might want, like:
