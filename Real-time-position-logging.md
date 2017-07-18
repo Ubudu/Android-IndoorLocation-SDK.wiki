@@ -42,12 +42,11 @@ Sample `toString()` output:
 The SDK exposes a sample implementation of the `Logger` interface named `RealTimeLogger` that can be used as follows:
 
 ```
-mIndoorLocationManager.setLogger(new RealTimeLogger(getApplicationContext()
-    , "http://mydomain.com/logger_webservice"));
+mIndoorLocationManager.setLogger(new RealTimeLogger("http://mydomain.com/logger_webservice"));
 ```
 
-This `Logger` pushes each received `PositionLog` object to the specified API url given in the constructor.
-If log cannot be send at the given moment in time it is persisted in the internal memory and will be sent later (an attempt to send persisted logs happens every 10 minutes).
+This `Logger` sends each received `PositionLog` object to the specified web socket server URL given in the constructor.
+The implementation of the network communication is based on a standard web socket.
 
 ### Custom logger
 
