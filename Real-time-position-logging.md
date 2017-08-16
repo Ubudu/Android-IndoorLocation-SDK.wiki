@@ -1,5 +1,3 @@
-**NOTE: At this moment this feature is available only in the v2.11.3-SNAPSHOT.**
-
 This feature allows to define a position analytics `Logger` implementation to the Indoor Location SDK. This provides a way to process the user position logs in any desired way. The `Logger` base class allows the developer to define any logic one might want.
 
 #### Logger base class
