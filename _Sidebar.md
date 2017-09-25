@@ -14,6 +14,7 @@
 * [Posting position history logs for analytics][positionhistorylogging]
 * [Ranged beacons notifier][rangedbeaconsnotifier]
 * [Real-time position logging][realtimelogging]
+* [Path finding][pathfinding]
 
 #### Tips & Tricks
 * [Fast integration with Google Maps][fastintegrationwithgooglemaps]
@@ -32,3 +33,4 @@
 [positionhistorylogging]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Posting-position-history-logs-for-analytics
 [floorsswitching]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Floors-switching
 [realtimelogging]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Real-time-position-logging
+[pathfinding]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/path-finding
