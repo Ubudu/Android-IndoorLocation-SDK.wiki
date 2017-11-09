@@ -101,3 +101,10 @@ wsServer.on('request', function(request) {
 ```
 
 ![](https://github.com/Ubudu/Android-IndoorLocation-SDK/raw/master/docs_images/realtimelogger.png) 
+
+#### Traject: Real time positions server and visualiser
+
+There is a tool developed by Ubudu that allows you to track positions from Indoor Location SDK in real time:
+[http://traject.ubudu.com](http://traject.ubudu.com) .
+
+![](https://github.com/Ubudu/Android-IndoorLocation-SDK/raw/master/docs_images/traject.png) 
