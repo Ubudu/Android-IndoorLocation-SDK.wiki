@@ -15,6 +15,7 @@
 * [Ranged beacons notifier][rangedbeaconsnotifier]
 * [Real-time position logging][realtimelogging]
 * [Path finding][pathfinding]
+* [Modes of operation][modesofoperation]
 
 #### Tips & Tricks
 * [Fast integration with Google Maps][fastintegrationwithgooglemaps]
@@ -34,3 +35,4 @@
 [floorsswitching]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Floors-switching
 [realtimelogging]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Real-time-position-logging
 [pathfinding]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/path-finding
+[modesofoperation]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Modes-of-operation
