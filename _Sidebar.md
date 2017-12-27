@@ -16,6 +16,7 @@
 * [Real-time position logging][realtimelogging]
 * [Path finding][pathfinding]
 * [Modes of operation][modesofoperation]
+* [Beacons scanning][beaconsscanning]
 
 #### Tips & Tricks
 * [Fast integration with Google Maps][fastintegrationwithgooglemaps]
@@ -36,3 +37,4 @@
 [realtimelogging]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Real-time-position-logging
 [pathfinding]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/path-finding
 [modesofoperation]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Modes-of-operation
+[beaconsscanning]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Beacons-scanning
