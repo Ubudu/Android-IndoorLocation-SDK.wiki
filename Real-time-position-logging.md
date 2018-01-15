@@ -55,6 +55,7 @@ Sample `toString()` output:
 	"il_sdk_ver": "2.11.3 (122)",
 	"lat": 52.201253,
 	"lon": 21.025857,
+        "zones": [60837, 60838],
 	"map_uuid": "48b0e580e7ae01347dd42e1e1603bcb9",
 	"origin": 0,
 	"timestamp": "2017-07-17T11:47:31Z",
