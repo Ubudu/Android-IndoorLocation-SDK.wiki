@@ -25,7 +25,6 @@
 [installing]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Installing
 [howtouse]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/How-to-use
 [preparingindoorlocationapplication]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Preparing-Indoor-Location-application-in-the-Ubudu-Manager-platform
-[automaticservicerestart]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Automatic-service-restart
 [embeddingapplicationdata]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Embedding-application-data
 [rangedbeaconsnotifier]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Ranged-beacons-notifier
 [compass]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Compass
