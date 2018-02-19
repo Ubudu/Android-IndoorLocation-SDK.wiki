@@ -7,7 +7,6 @@
 
 #### Features
 * [Floors switching][floorsswitching]
-* [Automatic service restart][automaticservicerestart]
 * [Tiles][tiles]
 * [Embedding application data][embeddingapplicationdata]
 * [Compass][compass]
