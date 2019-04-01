@@ -1,4 +1,4 @@
-# Android-IndoorLocation-SDK - v2.12.0
+# Android-IndoorLocation-SDK - v3.0.0
 
 For information on pricing, features, examples and our fantastic iBeacon compatible beacons please check our web-site
 [http://www.ubudu.com](http://www.ubudu.com). It is totally free to develop with Ubudu SDKs and we only charge usage... above a certain threshold.
