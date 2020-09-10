@@ -32,14 +32,3 @@ mIndoorLocationManager.setBackgroundOperationEnabled(true, foregroundServiceNoti
 ```
 
 It is mandatory to call this before calling `mIndoorLocationManager.start(mUbuduStartCallback)` method.
-
-It is important to remember to ask the user for proper location permissions:
-
-```
-if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-    permissions = new String[] {Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.FOREGROUND_SERVICE, Manifest.permission.ACCESS_BACKGROUND_LOCATION};
-} else {
-    permissions = new String[] {Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.FOREGROUND_SERVICE};
-}
-this.requestPermissions(permissions, REQUEST_CODE_LOCATION_PERMISSION);
-```
