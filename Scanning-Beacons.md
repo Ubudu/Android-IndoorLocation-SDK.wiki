@@ -37,16 +37,30 @@ Note 2: It is mandatory to ask user for location permission on the app level if 
 
 ```
 if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M
-                && ContextCompat.checkSelfPermission(getApplicationContext(),
-                Manifest.permission.ACCESS_FINE_LOCATION)
-                != PackageManager.PERMISSION_GRANTED) {
-            String[] permissions;
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-                permissions = new String[] {Manifest.permission.ACCESS_FINE_LOCATION,
-                        Manifest.permission.FOREGROUND_SERVICE, Manifest.permission.ACCESS_BACKGROUND_LOCATION};
+            && ContextCompat.checkSelfPermission(
+                applicationContext,
+                Manifest.permission.ACCESS_FINE_LOCATION
+            )
+            != PackageManager.PERMISSION_GRANTED
+        ) {
+            val permissions: Array<String> = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+                arrayOf(
+                    Manifest.permission.ACCESS_FINE_LOCATION,
+                    Manifest.permission.FOREGROUND_SERVICE,
+                    Manifest.permission.ACCESS_BACKGROUND_LOCATION
+                )
             } else {
-                permissions = new String[] {Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.FOREGROUND_SERVICE};
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
+                    arrayOf(
+                        Manifest.permission.ACCESS_FINE_LOCATION,
+                        Manifest.permission.FOREGROUND_SERVICE
+                    )
+                } else {
+                    arrayOf(
+                        Manifest.permission.ACCESS_FINE_LOCATION
+                    )
+                }
             }
-            this.requestPermissions(permissions, REQUEST_CODE_LOCATION_PERMISSION);
+            requestPermissions(permissions, REQUEST_CODE_PERMISSION_LOCATION)
         }
 ```
