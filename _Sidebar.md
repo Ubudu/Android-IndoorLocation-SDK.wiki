@@ -3,6 +3,7 @@
 #### Basics
 * [Installing][installing]
 * [How to use][howtouse]
+* [Scanning beacons][scanningbeacons]
 * [Georeferencing][georeferencing]
 
 #### Features
@@ -23,6 +24,7 @@
 [home]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki
 [installing]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Installing
 [howtouse]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/How-to-use
+[scanningbeacons]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/scanning-beacons
 [preparingindoorlocationapplication]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Preparing-Indoor-Location-application-in-the-Ubudu-Manager-platform
 [embeddingapplicationdata]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Embedding-application-data
 [rangedbeaconsnotifier]: https://github.com/Ubudu/Android-IndoorLocation-SDK/wiki/Ranged-beacons-notifier
