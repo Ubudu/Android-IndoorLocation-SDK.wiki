@@ -33,12 +33,10 @@ mIndoorLocationManager.setBackgroundOperationEnabled(true, foregroundServiceNoti
 
 Note 1: It is mandatory to call this before calling `mIndoorLocationManager.start(mUbuduStartCallback)` method.
 
-Note 2: It is mandatory to ask user for location permission on the app level:
+Note 2: It is mandatory to ask user for location permission on the app level if running on Android 6 or higher:
 
 ```
 if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
     this.requestPermissions(arrayOf(Manifest.permission.ACCESS_FINE_LOCATION), REQUEST_CODE_PERMISSION_LOCATION)
-} else {
-    indoorLocationProvider.start()
 }
 ```
