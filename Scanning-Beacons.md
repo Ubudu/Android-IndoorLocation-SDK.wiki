@@ -36,7 +36,17 @@ Note 1: It is mandatory to call this before calling `mIndoorLocationManager.star
 Note 2: It is mandatory to ask user for location permission on the app level if running on Android 6 or higher:
 
 ```
-if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-    this.requestPermissions(arrayOf(Manifest.permission.ACCESS_FINE_LOCATION), REQUEST_CODE_PERMISSION_LOCATION)
-}
+if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M
+                && ContextCompat.checkSelfPermission(getApplicationContext(),
+                Manifest.permission.ACCESS_FINE_LOCATION)
+                != PackageManager.PERMISSION_GRANTED) {
+            String[] permissions;
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+                permissions = new String[] {Manifest.permission.ACCESS_FINE_LOCATION,
+                        Manifest.permission.FOREGROUND_SERVICE, Manifest.permission.ACCESS_BACKGROUND_LOCATION};
+            } else {
+                permissions = new String[] {Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.FOREGROUND_SERVICE};
+            }
+            this.requestPermissions(permissions, REQUEST_CODE_LOCATION_PERMISSION);
+        }
 ```
