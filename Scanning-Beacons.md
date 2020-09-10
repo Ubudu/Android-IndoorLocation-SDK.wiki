@@ -31,4 +31,14 @@ In order to make SDK keep calculating positions when app is in background for lo
 mIndoorLocationManager.setBackgroundOperationEnabled(true, foregroundServiceNotification);
 ```
 
-It is mandatory to call this before calling `mIndoorLocationManager.start(mUbuduStartCallback)` method.
+Note 1: It is mandatory to call this before calling `mIndoorLocationManager.start(mUbuduStartCallback)` method.
+
+Note 2: It is mandatory to ask user for location permission on the app level:
+
+```
+if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+    this.requestPermissions(arrayOf(Manifest.permission.ACCESS_FINE_LOCATION), REQUEST_CODE_PERMISSION_LOCATION)
+} else {
+    indoorLocationProvider.start()
+}
+```
