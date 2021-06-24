@@ -15,9 +15,7 @@ To start using Indoor Location SDK in the mobile app an Ubudu Application must b
 
 -   click `Add` butoon to start creating new map,
 
--	configure and save all the map's information according to the map creation tool. For more details please read the following articles:
-	-	[Setup indoor map](http://community.ubudu.com/help/kb/indoor-location/setup-indoor-map)
-	-	[Geo-referencing indoor map/floor](http://community.ubudu.com/help/kb/indoor-location/geo-referencing-indoor-mapfloor)
+-	configure and save all the map's information according to the map creation tool,
 	
 - 	when your maps are ready go to the `Applications` section,
 
