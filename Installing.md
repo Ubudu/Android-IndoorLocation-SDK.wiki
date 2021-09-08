@@ -6,7 +6,7 @@
 ```
     repositories {
         mavenCentral()
-        maven { url 'http://nexus.ubudu.com:8081/repository/maven-releases/' }
+        maven { url 'https://nexus.ubudu.com/repository/maven-releases/' }
         maven { url "https://jitpack.io" }
     }
 ```
@@ -15,7 +15,7 @@
 
 ```
     dependencies {
-        compile('com.ubudu.indoorlocation:ubudu-indoor-location-sdk:3.0.8@aar') {
+        compile('com.ubudu.indoorlocation:ubudu-indoor-location-sdk:3.0.9@aar') {
             transitive = true
         }
         // …
